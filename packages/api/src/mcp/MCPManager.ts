@@ -1997,7 +1997,7 @@ Please follow these instructions when using tools from the respective MCP server
             oboUpstreamTokenProvider = createLazyOboUpstreamTokenProvider(
               upstreamTokenProviderResolver,
               options?.signal,
-              { mcpServer: serverName, scopes: oboConfig.scopes },
+              { mcpServer: serverName, scopes: oboConfig.scopes ?? '' },
             );
           }
           if (!oboUpstreamTokenProvider) {
